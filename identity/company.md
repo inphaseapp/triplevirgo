@@ -66,7 +66,7 @@ Details: [`logos/triplevirgo/README.md`](./logos/triplevirgo/README.md).
 | Product | Role (company site framing) | Domain |
 |---------|----------------------------|--------|
 | **MyPhase Mirror** | Understanding yourself | https://myphaseapp.com · Live |
-| **InPhase Playbook** | Understanding the woman you love | Launches December 25, 2026 · https://inphaseapp.com |
+| **InPhase Playbook** | Understanding the woman you love | Site live · https://inphaseapp.com · App launches December 25, 2026 |
 | **OurPhase** | Understanding each other | Coming soon on company site; platform domain https://ourphase.app |
 | **Reveal** | Reserved in identity system | Not on public company site until explicitly included |
 

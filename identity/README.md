@@ -63,7 +63,7 @@ Do not commit AuthKeys, `.p8` files, or other secrets into brand folders. A pers
 | Product | Public company site | Identity system |
 |---------|---------------------|-----------------|
 | MyPhase Mirror | Yes — live | [`products/myphase.md`](./products/myphase.md) |
-| InPhase Playbook | Yes — launches December 25, 2026 | [`products/inphase.md`](./products/inphase.md) |
+| InPhase Playbook | Yes — site live; app launches December 25, 2026 | [`products/inphase.md`](./products/inphase.md) |
 | OurPhase | Yes (Coming Soon) | [`products/ourphase.md`](./products/ourphase.md) |
 | Reveal | **No** — reserved; do not market on triplevirgo.com until decided | [`products/reveal.md`](./products/reveal.md) |
 

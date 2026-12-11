@@ -29,8 +29,9 @@ export default function SupportPage() {
       </p>
       <p>
         For app-specific help, use the support resources in MyPhase Mirror.
-        InPhase Playbook support will be offered when it launches on December
-        25, 2026. OurPhase support will be offered when the product launches.
+        InPhase Playbook’s site is live; app support will be offered when the
+        app launches on December 25, 2026. OurPhase support will be offered
+        when the product launches.
       </p>
       <p className="pt-2 text-ink/45">
         We typically respond within a few business days.

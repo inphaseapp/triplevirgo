@@ -80,9 +80,9 @@ export const products = [
     lead: "Relationship guidance for men.",
     description:
       "Better understand her rhythm so you can show up with greater connection and confidence.",
-    href: undefined,
+    href: "https://inphaseapp.com",
     storeHref: undefined,
-    status: "Launches December 25, 2026" as const,
+    status: "Site live · App launches December 25, 2026" as const,
   },
   {
     name: "OurPhase",
@@ -193,7 +193,7 @@ export const pressFaq = [
   {
     question: "What products do you make?",
     answer:
-      "MyPhase Mirror is live. InPhase Playbook launches December 25, 2026. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.",
+      "MyPhase Mirror is live. InPhase Playbook’s site is live, and the app launches December 25, 2026. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.",
   },
   {
     question: "Are these separate companies?",
@@ -334,7 +334,7 @@ export const downloadGroups: DownloadGroup[] = [
   {
     id: "inphase",
     label: "InPhase Playbook",
-    note: "Symbol master for now — wordmark lockup forthcoming. Launches December 25, 2026.",
+    note: "Symbol master for now — wordmark lockup forthcoming. Site is live; the app launches December 25, 2026.",
     items: [
       {
         name: "Brand kit",
