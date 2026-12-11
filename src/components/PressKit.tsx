@@ -237,15 +237,29 @@ export function PressKit() {
                     <p className="text-base leading-[1.9] text-ink/55">
                       {product.description}
                     </p>
-                    {product.href ? (
-                      <a
-                        href={product.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-block pt-2 text-[0.7rem] uppercase tracking-[0.18em] text-ink/50 underline decoration-ink/15 underline-offset-4 transition-colors hover:text-ink"
-                      >
-                        {product.href.replace("https://", "")}
-                      </a>
+                    {product.href || product.storeHref ? (
+                      <p className="flex flex-wrap gap-x-6 gap-y-2 pt-2">
+                        {product.href ? (
+                          <a
+                            href={product.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[0.7rem] uppercase tracking-[0.18em] text-ink/50 underline decoration-ink/15 underline-offset-4 transition-colors hover:text-ink"
+                          >
+                            {product.href.replace("https://", "")}
+                          </a>
+                        ) : null}
+                        {product.storeHref ? (
+                          <a
+                            href={product.storeHref}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[0.7rem] uppercase tracking-[0.18em] text-ink/50 underline decoration-ink/15 underline-offset-4 transition-colors hover:text-ink"
+                          >
+                            App Store
+                          </a>
+                        ) : null}
+                      </p>
                     ) : null}
                   </div>
                 </li>
@@ -265,8 +279,8 @@ export function PressKit() {
             <p className="max-w-2xl text-base leading-[1.9] text-ink/55">
               Four marks in one constellation.{" "}
               <span className="text-ink/70">triplevirgo</span> — sacred geometry
-              on dusk and night. MyPhase — moonstone and rose quartz crescents.
-              InPhase — Cosmic Violet and Solar Gold in dual light. OurPhase —
+              on dusk and night. MyPhase Mirror — moonstone and rose quartz crescents.
+              InPhase Playbook — Cosmic Violet and Solar Gold in dual light. OurPhase —
               warm paper, ochre, and walnut. Each is identity, not ornament; give
               the form room to breathe.
             </p>
@@ -305,13 +319,13 @@ export function PressKit() {
                 >
                   <Image
                     src="/brand/myphase/avatar-charcoal-1024.png"
-                    alt="MyPhase emblem — moonstone and rose quartz"
+                    alt="MyPhase Mirror emblem — moonstone and rose quartz"
                     width={512}
                     height={512}
                     className="h-[72%] w-[72%] object-contain"
                   />
                 </div>
-                <p className="mt-5 font-serif text-lg text-ink">MyPhase</p>
+                <p className="mt-5 font-serif text-lg text-ink">MyPhase Mirror</p>
                 <p className="mt-1 text-sm text-ink/45">Moonstone & rose quartz</p>
               </li>
 
@@ -325,13 +339,13 @@ export function PressKit() {
                 >
                   <Image
                     src="/brand/inphase/app-icon-1024.png"
-                    alt="InPhase app icon — Cosmic Violet and Solar Gold"
+                    alt="InPhase Playbook app icon — Cosmic Violet and Solar Gold"
                     width={512}
                     height={512}
                     className="h-[68%] w-[68%] object-contain"
                   />
                 </div>
-                <p className="mt-5 font-serif text-lg text-ink">InPhase</p>
+                <p className="mt-5 font-serif text-lg text-ink">InPhase Playbook</p>
                 <p className="mt-1 text-sm text-ink/45">Violet & solar gold</p>
               </li>
 

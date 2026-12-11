@@ -28,8 +28,9 @@ export default function SupportPage() {
         </a>
       </p>
       <p>
-        For app-specific help, use the support resources in MyPhase or InPhase.
-        OurPhase support will be offered when the product launches.
+        For app-specific help, use the support resources in MyPhase Mirror.
+        InPhase Playbook support will be offered when it launches on December
+        25, 2026. OurPhase support will be offered when the product launches.
       </p>
       <p className="pt-2 text-ink/45">
         We typically respond within a few business days.

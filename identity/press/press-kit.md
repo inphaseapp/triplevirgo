@@ -18,11 +18,11 @@ A central resource for media, partners, designers, developers, and collaborators
 
 ## Boilerplate (short)
 
-TripleVirgo creates thoughtfully designed technology that offers people the opportunity to better understand themselves and each other. Through apps like MyPhase and InPhase, the company builds tools for reflection, relationships, and life’s natural rhythms.
+TripleVirgo creates thoughtfully designed technology that offers people the opportunity to better understand themselves and each other. Through apps like MyPhase Mirror and InPhase Playbook, the company builds tools for reflection, relationships, and life’s natural rhythms.
 
 ## Boilerplate (long)
 
-TripleVirgo, LLC is a technology company building applications that cultivate awareness rather than capture attention. Founded on the question “How can technology help us better understand ourselves and each other?”, TripleVirgo develops a constellation of products — including MyPhase and InPhase — designed with presence, compassion, and intention. The company believes deeper understanding creates stronger relationships with ourselves, each other, and the world around us.
+TripleVirgo, LLC is a technology company building applications that cultivate awareness rather than capture attention. Founded on the question “How can technology help us better understand ourselves and each other?”, TripleVirgo develops a constellation of products — including MyPhase Mirror and InPhase Playbook — designed with presence, compassion, and intention. The company believes deeper understanding creates stronger relationships with ourselves, each other, and the world around us.
 
 ## Website
 

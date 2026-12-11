@@ -27,9 +27,9 @@ export const companyFacts = {
     "How can technology help us better understand ourselves and each other?",
   mantra: "The background whispers. The details shimmer. The logo sings.",
   boilerplateShort:
-    "TripleVirgo creates thoughtfully designed technology that offers people the opportunity to better understand themselves and each other. Through apps like MyPhase and InPhase, the company builds tools for reflection, relationships, and life’s natural rhythms.",
+    "TripleVirgo creates thoughtfully designed technology that offers people the opportunity to better understand themselves and each other. Through apps like MyPhase Mirror and InPhase Playbook, the company builds tools for reflection, relationships, and life’s natural rhythms.",
   boilerplateLong:
-    "TripleVirgo, LLC is a technology company building applications that cultivate awareness rather than capture attention. Founded on the question “How can technology help us better understand ourselves and each other?”, TripleVirgo develops a constellation of products — including MyPhase and InPhase — designed with presence, compassion, and intention. The company believes deeper understanding creates stronger relationships with ourselves, each other, and the world around us.",
+    "TripleVirgo, LLC is a technology company building applications that cultivate awareness rather than capture attention. Founded on the question “How can technology help us better understand ourselves and each other?”, TripleVirgo develops a constellation of products — including MyPhase Mirror and InPhase Playbook — designed with presence, compassion, and intention. The company believes deeper understanding creates stronger relationships with ourselves, each other, and the world around us.",
   northStar: [
     "We don’t build technology to capture attention.",
     "We build technology to cultivate awareness.",
@@ -65,22 +65,24 @@ export const founderCopy = {
 
 export const products = [
   {
-    name: "MyPhase",
+    name: "MyPhase Mirror",
     role: "Understanding yourself",
     lead: "Personal guidance for women.",
     description:
       "Understand your body’s natural rhythm and honor what each phase is asking of you.",
     href: "https://myphaseapp.com",
+    storeHref: "https://apps.apple.com/app/id6779064387",
     status: "Live" as const,
   },
   {
-    name: "InPhase",
+    name: "InPhase Playbook",
     role: "Understanding the woman you love",
     lead: "Relationship guidance for men.",
     description:
       "Better understand her rhythm so you can show up with greater connection and confidence.",
-    href: "https://inphaseapp.com",
-    status: "Live" as const,
+    href: undefined,
+    storeHref: undefined,
+    status: "Launches December 25, 2026" as const,
   },
   {
     name: "OurPhase",
@@ -88,6 +90,7 @@ export const products = [
     lead: "Shared guidance for every relationship.",
     description: "Helping two people better understand each other.",
     href: undefined,
+    storeHref: undefined,
     status: "Coming soon" as const,
   },
 ] as const;
@@ -137,7 +140,7 @@ export type ProductPalette = {
 export const productPalettes: ProductPalette[] = [
   {
     id: "myphase",
-    label: "MyPhase",
+    label: "MyPhase Mirror",
     note: "White Moonstone and Rose Quartz — gemstone materials, not metallic finishes.",
     colors: [
       { name: "Moonstone pearl", hex: "#F7F3F0", role: "Primary light" },
@@ -150,7 +153,7 @@ export const productPalettes: ProductPalette[] = [
   },
   {
     id: "inphase",
-    label: "InPhase",
+    label: "InPhase Playbook",
     note: "Brand board v1 — Cosmic Violet body, Solar Gold glow, Midnight plate.",
     colors: [
       { name: "Midnight", hex: "#080D1A", role: "Plate" },
@@ -190,7 +193,7 @@ export const pressFaq = [
   {
     question: "What products do you make?",
     answer:
-      "MyPhase and InPhase are live. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.",
+      "MyPhase Mirror is live. InPhase Playbook launches December 25, 2026. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.",
   },
   {
     question: "Are these separate companies?",
@@ -292,7 +295,7 @@ export const downloadGroups: DownloadGroup[] = [
   },
   {
     id: "myphase",
-    label: "MyPhase",
+    label: "MyPhase Mirror",
     note: "Moonstone and rose quartz crescents — kept whole, as gemstones.",
     items: [
       {
@@ -330,8 +333,8 @@ export const downloadGroups: DownloadGroup[] = [
   },
   {
     id: "inphase",
-    label: "InPhase",
-    note: "Symbol master for now — wordmark lockup forthcoming.",
+    label: "InPhase Playbook",
+    note: "Symbol master for now — wordmark lockup forthcoming. Launches December 25, 2026.",
     items: [
       {
         name: "Brand kit",

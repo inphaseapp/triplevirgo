@@ -1,13 +1,15 @@
-# MyPhase
+# MyPhase Mirror
 
-Canonical product identity. Company-site constellation copy and product-repo brand constants are both recorded; see conflicts at the end.
+Public product name: **MyPhase Mirror**. Canonical product identity. Company-site constellation copy and product-repo brand constants are both recorded; see conflicts at the end.
 
 ## Status & domains
 
 | Field | Value |
 |-------|--------|
+| Public name | MyPhase Mirror |
 | Status | Live |
 | Product site | https://myphaseapp.com |
+| App Store | https://apps.apple.com/app/id6779064387 |
 | Company constellation | Yes — Understanding yourself |
 | Legal | TripleVirgo, LLC |
 | Bundle ID | `com.triplevirgo.myphase` |
