@@ -44,7 +44,7 @@ const within = {
   name: "within",
   lead: "Find your way back to yourself.",
   description: "A gentle practice for exploring how you want to feel.",
-  cta: "Try Within",
+  cta: "Explore Within",
   href: "/within",
   available: true,
 } as const;
