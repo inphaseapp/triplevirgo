@@ -16,7 +16,11 @@ const organizationJsonLd = {
   email: "connect@triplevirgo.com",
   description:
     "Building technology that inspires understanding. Thoughtfully designed apps for reflection, relationships, and self-awareness.",
-  sameAs: ["https://myphaseapp.com", "https://inphaseapp.com"],
+  sameAs: [
+    "https://myphaseapp.com",
+    "https://apps.apple.com/app/id6779064387",
+    "https://inphaseapp.com",
+  ],
 };
 
 export default function HomePage() {

@@ -6,24 +6,25 @@ import { VirgoConstellation } from "./VirgoConstellation";
 
 const stars = [
   {
-    name: "MyPhase",
+    name: "MyPhase Mirror",
     lead: "Personal guidance for women.",
     description:
       "Understand your body’s natural rhythm and honor what each phase is asking of you.",
-    cta: "Explore MyPhase",
+    cta: "Explore MyPhase Mirror",
     href: "https://myphaseapp.com",
+    storeHref: "https://apps.apple.com/app/id6779064387",
     available: true,
     /** Desktop triangle vertex — title sits on the node */
     desktopClass: "md:left-[14%] md:top-[52%]",
   },
   {
-    name: "InPhase",
+    name: "InPhase Playbook",
     lead: "Relationship guidance for men.",
     description:
       "Better understand her rhythm so you can show up with greater connection and confidence.",
-    cta: "Explore InPhase",
-    href: "https://inphaseapp.com",
-    available: true,
+    cta: "Launches December 25, 2026",
+    href: undefined,
+    available: false,
     desktopClass: "md:left-1/2 md:top-[6%]",
   },
   {
@@ -58,7 +59,7 @@ function StarCard({
     <>
       <div className="relative flex items-center justify-center py-2">
         <GuidingStar delay={`${index * 1.2}s`} size="sm" />
-        <h3 className="relative z-10 font-serif text-2xl tracking-[0.06em] text-ink md:text-[1.75rem]">
+        <h3 className="relative z-10 max-w-[12rem] font-serif text-2xl leading-tight tracking-[0.04em] text-ink md:max-w-[14rem] md:text-[1.65rem]">
           {star.name}
         </h3>
       </div>
@@ -68,7 +69,7 @@ function StarCard({
       <p className="mx-auto mt-4 max-w-[240px] text-sm leading-[1.8] text-ink/55">
         {star.description}
       </p>
-      <div className="mt-7">
+      <div className="mt-7 flex flex-col items-center gap-3">
         {star.available && star.href ? (
           <a
             href={star.href}
@@ -83,6 +84,16 @@ function StarCard({
             {star.cta}
           </button>
         )}
+        {"storeHref" in star && star.storeHref ? (
+          <a
+            href={star.storeHref}
+            className="btn-ghost"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            App Store
+          </a>
+        ) : null}
       </div>
     </>
   );
