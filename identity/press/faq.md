@@ -10,7 +10,7 @@ The name comes from our founder Jeane Divine’s natal chart — Sun, Rising, an
 
 ### What products do you make?
 
-MyPhase Mirror is live. InPhase Playbook launches December 25, 2026. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.
+MyPhase Mirror is live. InPhase Playbook’s site is live, and the app launches December 25, 2026. OurPhase is coming soon. Reveal is reserved in the brand constellation and is not currently marketed on triplevirgo.com.
 
 ### Are these separate companies?
 

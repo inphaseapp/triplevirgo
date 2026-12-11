@@ -9,8 +9,8 @@
 | Category | Consumer technology / wellness / relationships |
 | Founding idea | Technology that inspires understanding |
 | Core question | How can technology help us better understand ourselves and each other? |
-| Live products | MyPhase Mirror |
-| Upcoming (public constellation) | InPhase Playbook (December 25, 2026), OurPhase |
+| Live products | MyPhase Mirror · InPhase Playbook site |
+| Upcoming (public constellation) | InPhase Playbook app (December 25, 2026), OurPhase |
 | Reserved (identity only; not on company site) | Reveal |
 | Product sites | https://myphaseapp.com · https://apps.apple.com/app/id6779064387 · https://inphaseapp.com |
 | OurPhase domain (platform) | https://ourphase.app |

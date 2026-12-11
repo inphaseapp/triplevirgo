@@ -22,9 +22,10 @@ const stars = [
     lead: "Relationship guidance for men.",
     description:
       "Better understand her rhythm so you can show up with greater connection and confidence.",
-    cta: "Launches December 25, 2026",
-    href: undefined,
-    available: false,
+    cta: "Explore InPhase Playbook",
+    href: "https://inphaseapp.com",
+    note: "App launches December 25, 2026",
+    available: true,
     desktopClass: "md:left-1/2 md:top-[6%]",
   },
   {
@@ -93,6 +94,9 @@ function StarCard({
           >
             App Store
           </a>
+        ) : null}
+        {"note" in star && star.note ? (
+          <p className="max-w-[14rem] text-sm leading-snug text-ink/45">{star.note}</p>
         ) : null}
       </div>
     </>

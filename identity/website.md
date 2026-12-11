@@ -104,7 +104,7 @@ No additional hero marketing copy beyond this stack.
 | Product | Lead | Description | CTA / link |
 |---------|------|-------------|------------|
 | MyPhase Mirror | Personal guidance for women. | Understand your body’s natural rhythm and honor what each phase is asking of you. | Explore MyPhase Mirror → https://myphaseapp.com · App Store → https://apps.apple.com/app/id6779064387 · Live |
-| InPhase Playbook | Relationship guidance for men. | Better understand her rhythm so you can show up with greater connection and confidence. | Launches December 25, 2026 *(no explore link until launch)* |
+| InPhase Playbook | Relationship guidance for men. | Better understand her rhythm so you can show up with greater connection and confidence. | Explore InPhase Playbook → https://inphaseapp.com · App launches December 25, 2026 |
 | OurPhase | Shared guidance for every relationship. | Helping two people better understand each other. | Coming Soon *(no “coming soon” inside the description sentence)* |
 
 **Closing whisper:** One constellation under the TripleVirgo philosophy — with room for new stars to appear.

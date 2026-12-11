@@ -7,7 +7,7 @@ Public product name: **InPhase Playbook**. Canonical product identity.
 | Field | Value |
 |-------|--------|
 | Public name | InPhase Playbook |
-| Status | Launches December 25, 2026 |
+| Status | Site live · App launches December 25, 2026 |
 | Product site | https://inphaseapp.com |
 | Company constellation | Yes — Understanding the woman you love |
 | Legal | TripleVirgo, LLC |
