@@ -45,12 +45,21 @@ export function Philosophy() {
             noise.
           </p>
 
-          <p className="pt-4">Everything we build begins with a simple question:</p>
+          <p className="pt-4">
+            Everything I create is born from lived experience, a deep desire to
+            be understood, and a lifelong fascination with the patterns that
+            shape who we are and how we relate to one another.
+          </p>
 
-          <blockquote className="mx-auto mt-2 max-w-md border-t border-rose-gold/40 pt-10 font-serif text-[clamp(1.3rem,2.5vw,1.7rem)] leading-[1.55] text-ink">
-            &ldquo;How can technology help us better understand ourselves and
-            each other?&rdquo;
-          </blockquote>
+          <p>
+            Through technology, I bring these patterns into awareness, creating
+            opportunities for recognition, understanding and deeper connection.
+          </p>
+
+          <p className="font-serif text-[clamp(1.25rem,2.2vw,1.5rem)] leading-[1.55] text-ink">
+            triplevirgo is where my curiosity, creativity and love for the human
+            experience come together.
+          </p>
         </div>
       </div>
     </section>

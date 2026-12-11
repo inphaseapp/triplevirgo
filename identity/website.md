@@ -127,9 +127,11 @@ We believe the most meaningful innovations are those that deepen self-awareness,
 
 Our products are designed to encourage reflection instead of distraction, curiosity instead of judgment, and wisdom instead of noise.
 
-Everything we build begins with a simple question:
+Everything I create is born from lived experience, a deep desire to be understood, and a lifelong fascination with the patterns that shape who we are and how we relate to one another.
 
-> “How can technology help us better understand ourselves and each other?”
+Through technology, I bring these patterns into awareness, creating opportunities for recognition, understanding and deeper connection.
+
+triplevirgo is where my curiosity, creativity and love for the human experience come together.
 
 Layout: centered editorial; Virgo faint in background; premium vertical rhythm.
 
